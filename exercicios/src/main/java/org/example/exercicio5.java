@@ -6,6 +6,7 @@ public class exercicio5 {
 
         // Exibe o resultado formatado
         System.out.printf("O valor na escala de 0-100%% é: %.2f%%\n", resultado);
+        System.out.println("Teste de gitHub");
     }
 
     /**
